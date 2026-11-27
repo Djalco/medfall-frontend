@@ -1,0 +1,34 @@
+import { Component, input, signal } from '@angular/core';
+import { MENU } from '../../../core/constants/navigation/menu';
+
+@Component({
+  imports: [],
+  selector: 'app-sidebar',
+  styleUrl: './sidebar.css',
+  templateUrl: './sidebar.html',
+})
+export class Sidebar {
+  sidebarOpen = input(true);
+
+  menu = MENU;
+
+  menuItem = new Map<string, boolean>(this.menu.map((item) => [item.name!, false]));
+  menuOpen = signal(this.menuItem)
+  toggleMenu(item: string) {
+    this.menuOpen.update((current) => {
+      const selectedMenu = this.menu.find(m => m.name === item);
+
+      if (selectedMenu?.subMenu && selectedMenu.subMenu.length > 0) {
+        const copy = new Map(current);
+        const currentState = copy.get(item) ?? false;
+        copy.set(item, !currentState);
+        return copy;
+      } else {
+        return current;
+      }
+    });
+
+    console.log(this.menuOpen());
+  }
+
+}

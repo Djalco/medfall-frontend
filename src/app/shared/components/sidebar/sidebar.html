@@ -1,0 +1,25 @@
+<aside class="sidebar" [class.sidebar-closed]="!sidebarOpen()">
+
+    <nav>
+        <ul>
+            @for (item of menu; track item) {
+            <li>
+                <div (click)="toggleMenu(item.name!)">
+                    {{ item.name }}
+                </div>
+
+                @if (item.subMenu?.length! > 0 && menuOpen().get(item.name!)) {
+                <ul>
+                    @for (subItem of item.subMenu; track subItem) {
+                    <li>
+                        {{ subItem }}
+                    </li>
+                    }
+                </ul>
+                }
+            </li>
+            }
+        </ul>
+    </nav>
+
+</aside>

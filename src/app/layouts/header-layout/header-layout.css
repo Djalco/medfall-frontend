@@ -1,0 +1,28 @@
+/* Layout global */
+.app-layout {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* Zone de travail sous le Header */
+.app-body {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* Contenu principal */
+.main-content {
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+    background-color: #f4f6f9;
+    padding: 30px;
+    overflow-y: auto;
+    transition: width 0.3s ease;
+    box-sizing: border-box;
+}

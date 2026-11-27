@@ -1,0 +1,19 @@
+<div class="app-layout">
+    <!-- Header -->
+    <app-header (menuToggle)="toggleSidebar()"></app-header>
+
+    <!-- Main Content -->
+    <!-- Zone de travail -->
+    <div class="app-body" [class.sidebar-closed]="!sidebarOpen()">
+    
+        <!-- Sidebar -->
+        <app-sidebar [sidebarOpen]="sidebarOpen()"></app-sidebar>
+    
+        <!-- Contenu principal -->
+        <main class="main-content">
+            <h1>Bienvenue sur MEDFALL</h1>
+            <p>Administration de la plateforme</p>
+        </main>
+    
+    </div>
+</div>

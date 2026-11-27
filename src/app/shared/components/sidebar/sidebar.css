@@ -1,0 +1,100 @@
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    height: 100%;
+    background-color: #203851;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+
+    transition: width 0.3s ease, padding 0.3s ease;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+/* Sidebar fermée */
+.sidebar-closed {
+    width: 0;
+    padding-left: 0;
+    padding-right: 0;
+}
+:host {
+    display: block;
+    height: 100%;
+}
+
+
+.sidebar.sidebar-closed {
+    width: 0;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.sidebar nav {
+    padding: 20px 12px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar nav>ul {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar nav>ul>li {
+    width: 100%;
+}
+
+/* Menus principaux */
+.sidebar nav>ul>li>div {
+    display: flex;
+    align-items: center;
+    min-height: 42px;
+    padding: 0 14px;
+    border-radius: 8px;
+    color: #d7e2ee;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+    box-sizing: border-box;
+}
+
+.sidebar nav>ul>li>div:hover {
+    background: #2d4967;
+    color: #ffffff;
+}
+
+/* Sous-menus */
+.sidebar nav>ul>li>ul {
+    padding: 4px 0 8px 18px;
+}
+
+.sidebar nav>ul>li>ul>li {
+    padding: 10px 12px;
+    color: #aebfd0;
+    font-size: 13px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.sidebar nav>ul>li>ul>li:hover {
+    background: #2d4967;
+    color: #ffffff;
+}
+
+/* Scrollbar */
+.sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #45617c;
+    border-radius: 10px;
+}
