@@ -12,7 +12,7 @@
                 <ul>
                     @for (subItem of item.subMenu; track subItem) {
                     <li>
-                        <a [routerLink]="subItem.route">
+                        <a [routerLink]="subItem.route" routerLinkActive="active">
                             {{ subItem.name }}
                         </a>
                     </li>

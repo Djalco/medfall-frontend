@@ -1,9 +1,9 @@
 import { Component, input, signal } from '@angular/core';
 import { MENU } from '../../../core/constants/navigation/menu';
-import { RouterLink } from '@angular/router';
+import { RouterLink, RouterLinkActive } from '@angular/router';
 
 @Component({
-  imports: [RouterLink],
+  imports: [RouterLink,RouterLinkActive],
   selector: 'app-sidebar',
   styleUrl: './sidebar.css',
   templateUrl: './sidebar.html',
