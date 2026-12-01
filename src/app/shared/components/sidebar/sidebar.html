@@ -1,25 +1,31 @@
 <aside class="sidebar" [class.sidebar-closed]="!sidebarOpen()">
-
     <nav>
         <ul>
-            @for (item of menu; track item) {
+            @for (item of menu; track item.name) {
             <li>
+                @if (item.subMenu?.length) {
                 <div (click)="toggleMenu(item.name!)">
                     {{ item.name }}
                 </div>
 
-                @if (item.subMenu?.length! > 0 && menuOpen().get(item.name!)) {
+                @if (menuOpen().get(item.name!)) {
                 <ul>
                     @for (subItem of item.subMenu; track subItem) {
                     <li>
-                        {{ subItem }}
+                        <a [routerLink]="subItem.route">
+                            {{ subItem.name }}
+                        </a>
                     </li>
                     }
                 </ul>
+                }
+                } @else {
+                <a [routerLink]="item.route">
+                    {{ item.name }}
+                </a>
                 }
             </li>
             }
         </ul>
     </nav>
-
 </aside>

@@ -1,8 +1,9 @@
 import { Component, input, signal } from '@angular/core';
 import { MENU } from '../../../core/constants/navigation/menu';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [],
+  imports: [RouterLink],
   selector: 'app-sidebar',
   styleUrl: './sidebar.css',
   templateUrl: './sidebar.html',
@@ -21,8 +22,12 @@ export class Sidebar {
       if (selectedMenu?.subMenu && selectedMenu.subMenu.length > 0) {
         const copy = new Map(current);
         const currentState = copy.get(item) ?? false;
-        copy.set(item, !currentState);
-        return copy;
+        copy.forEach((_, key: string) => {
+          if (key !== item) {
+            copy.set(key, false);
+          }
+        });
+        return copy.set(item, !currentState);
       } else {
         return current;
       }
