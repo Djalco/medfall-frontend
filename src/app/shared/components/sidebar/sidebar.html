@@ -4,15 +4,20 @@
             @for (item of menu; track item.name) {
             <li>
                 @if (item.subMenu?.length) {
-                <div (click)="toggleMenu(item.name!)">
+                <div (click)="toggleMenu(item.name!)" class="menu-label">
+                    <svg [lucideIcon]="item.icon!" ></svg>
+
                     {{ item.name }}
                 </div>
 
                 @if (menuOpen().get(item.name!)) {
                 <ul>
                     @for (subItem of item.subMenu; track subItem) {
-                    <li>
-                        <a [routerLink]="subItem.route" routerLinkActive="active">
+                    <li  >
+                        
+                        <a [routerLink]="subItem.route" routerLinkActive="active" class="menu-label">
+                            <svg [lucideIcon]="subItem.icon!"></svg>
+
                             {{ subItem.name }}
                         </a>
                     </li>
@@ -20,7 +25,9 @@
                 </ul>
                 }
                 } @else {
-                <a [routerLink]="item.route">
+                <a [routerLink]="item.route" class="menu-label">
+                    <svg [lucideIcon]="item.icon!" class="card-icon"></svg>
+
                     {{ item.name }}
                 </a>
                 }

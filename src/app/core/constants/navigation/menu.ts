@@ -5,67 +5,67 @@ export const MENU: MenuItem[] = [
     {
         name: 'Dashboard',
         route: ROUTES.DASHBOARD,
-        icon: 'menu',
+        icon: 'layout-dashboard',
 
     },
     {
         name: 'Données médicales',
         route: ROUTES.MEDICAL_DATA.BASE,
-        icon: 'medical-data',
+        icon: 'database',
         subMenu: [
             {
                 name: 'Medication Classes',
                 route: ROUTES.MEDICAL_DATA.MEDICATION_CLASSES,
-                icon: 'medication-classes'
+                icon: 'layers'
             },
             {
                 name: 'Molecules',
                 route: ROUTES.MEDICAL_DATA.MOLECULES,
-                icon: 'molecules'
+                icon: 'pill'
             },
             {
                 name: 'Targets',
                 route: ROUTES.MEDICAL_DATA.TARGETS,
-                icon: 'targets'
+                icon: 'target'
             },
             {
                 name: 'Pathologies',
                 route: ROUTES.MEDICAL_DATA.PATHOLOGIES,
-                icon: 'pathologies'
+                icon: 'heart-pulse'
             }
         ]
     },
     {
         name: 'Moteur de détection',
         route: ROUTES.DETECTION_ENGINE.BASE,
-        icon: 'detection-engine',
+        icon: 'shield-check',
         subMenu: [
             {
                 name: 'Rules',
                 route: ROUTES.DETECTION_ENGINE.RULES,
-                icon: 'rules'
+                icon: 'list-check'
             },
             {
                 name: 'Risk Effects',
                 route: ROUTES.DETECTION_ENGINE.RISK_EFFECTS,
-                icon: 'risk-effects'
+                icon: 'triangle-alert'
             },
             {
                 name: 'Recommendations',
                 route: ROUTES.DETECTION_ENGINE.RECOMMENDATIONS,
-                icon: 'recommendations'
+                icon: 'lightbulb'
             },
             {
                 name: 'Conditions',
                 route: ROUTES.DETECTION_ENGINE.CONDITIONS,
-                icon: 'conditions'
+                icon: 'sliders-horizontal'
             }
         ]
     },
     {
         name: 'Administration',
         route: ROUTES.ADMINISTRATION.BASE,
-        icon: 'administration',
+        icon: 'users',
         subMenu: [
             {
                 name: 'Users',
@@ -75,7 +75,7 @@ export const MENU: MenuItem[] = [
             {
                 name: 'Contacts',
                 route: ROUTES.ADMINISTRATION.CONTACTS,
-                icon: 'contacts'
+                icon: 'contact'
             }
         ]
     }

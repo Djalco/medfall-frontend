@@ -121,3 +121,16 @@
     background: #45617c;
     border-radius: 10px;
 }
+
+.menu-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.menu-label svg {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    gap: 12px;
+}

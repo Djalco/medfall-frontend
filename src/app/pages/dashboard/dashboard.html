@@ -1,1 +1,21 @@
-<p>dashboard works!</p>
+<div class="dashboard-container">
+    <header class="dashboard-header">
+        <h1>Dashboard Admin</h1>
+        <p>
+            Vue d'ensemble de la plateforme MEDFALL
+        </p>
+    </header>
+
+    <section class="dashboard-cards">
+        @for (card of cards; track card.title) {
+        <div class="dashboard-card">
+
+            <svg [lucideIcon]="card.icon" class="card-icon"></svg>
+            <h2>{{ card.title }}</h2>
+            <p class="card-value">{{ card.value }}</p>
+            <p>{{ card.description }}</p>
+            <a [routerLink]="card.route">Voir les détails</a>
+        </div>
+        }
+    </section>
+</div>

@@ -1,9 +1,10 @@
 import { Component, input, signal } from '@angular/core';
 import { MENU } from '../../../core/constants/navigation/menu';
 import { RouterLink, RouterLinkActive } from '@angular/router';
+import { LucideDynamicIcon } from '@lucide/angular';
 
 @Component({
-  imports: [RouterLink,RouterLinkActive],
+  imports: [RouterLink,RouterLinkActive,LucideDynamicIcon],
   selector: 'app-sidebar',
   styleUrl: './sidebar.css',
   templateUrl: './sidebar.html',

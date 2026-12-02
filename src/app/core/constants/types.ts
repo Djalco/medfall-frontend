@@ -9,3 +9,10 @@ export interface SubMenuItem {
   route?: string;
   icon?: string;
 }
+export interface Card {
+  title: string;
+  value: number;
+  description: string;
+  route: string;
+  icon: string;
+}
